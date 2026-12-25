@@ -38,10 +38,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/chiyuhan59-debug/dsh-model-probe.git"
+    "url": "git+https://github.com/Babel-Astral/dsh-model-probe.git"
   },
-  "homepage": "https://github.com/chiyuhan59-debug/dsh-model-probe#readme",
-  "bugs": "https://github.com/chiyuhan59-debug/dsh-model-probe/issues",
+  "homepage": "https://github.com/Babel-Astral/dsh-model-probe#readme",
+  "bugs": "https://github.com/Babel-Astral/dsh-model-probe/issues",
   "keywords": [
     "dsh",
     "dsh-plugin",
