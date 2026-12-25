@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Model Probe",
+    "description": "Adds a Check control at the left of the composer tool row. One click sends a minimal request through the model currently selected for the session and reports whether it answered, plus the time to the first chunk."
+  }
+}

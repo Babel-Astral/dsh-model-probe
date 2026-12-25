@@ -1,0 +1,7 @@
+# dsh-model-probe — bundle patch
+#
+# 插入一行 Host 插件 + 一行客户端插件。两者同名，Loader 按包解析。
+
+- insert:
+    - id: dsh-model-probe
+      name: dsh-model-probe

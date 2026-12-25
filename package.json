@@ -1,0 +1,53 @@
+{
+  "name": "dsh-model-probe",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Probe the currently selected model: one click sends a minimal request through the model's own provider route and reports whether it answered and how long it took.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/en.json",
+    "locale/zh.json",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chiyuhan59-debug/dsh-model-probe.git"
+  },
+  "homepage": "https://github.com/chiyuhan59-debug/dsh-model-probe#readme",
+  "bugs": "https://github.com/chiyuhan59-debug/dsh-model-probe/issues",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "probe",
+    "latency",
+    "model"
+  ]
+}

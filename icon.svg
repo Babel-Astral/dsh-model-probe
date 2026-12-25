@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Model probe">
+  <rect width="64" height="64" rx="6" fill="#16181c"/>
+  <!-- 雷达弧 -->
+  <path d="M20 40a12 12 0 0 1 12-12" fill="none" stroke="#2fc6f0" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M20 48a20 20 0 0 1 20-20" fill="none" stroke="#2fc6f0" stroke-width="2.6" stroke-linecap="round" opacity="0.55"/>
+  <path d="M20 32a4 4 0 0 1 4-4" fill="none" stroke="#2fc6f0" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- 信号源 -->
+  <circle cx="24" cy="44" r="3.4" fill="#e8f2f8"/>
+  <!-- 在线对勾 -->
+  <path d="M38 44l5 5 9-11" fill="none" stroke="#34d399" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
